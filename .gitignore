@@ -1,0 +1,27 @@
+# Local model weights, caches, and virtual environments
+models/
+.venv/
+venv/
+env/
+.hf_cache/
+.uv_cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Archives & temporary outputs
+*.zip
+*.tar.gz
+figures/single_panels/

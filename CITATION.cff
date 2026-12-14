@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data in your research, please cite this repository and the upstream CellGemma model."
+title: "CellGemma-ALS: Zero-Shot Single-Cell Perturbation Modeling of Dp44mT-Induced TFEB/CLEAR Lysosomal and Selective Autophagy Programs"
+type: software
+authors:
+  - family-names: "Xiao"
+    given-names: "Xianglu"
+repository-code: "https://github.com/XiangLuXiao/CellGemma-ALS"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-14"
+keywords:
+  - ALS
+  - CellGemma
+  - Dp44mT
+  - TFEB
+  - lysosome
+  - autophagy
+  - single-cell perturbation modeling
+references:
+  - type: software
+    title: "CellGemma (google/cellgemma-e4b)"
+    authors:
+      - name: "Google DeepMind"
+    url: "https://huggingface.co/google/cellgemma-e4b"
+    license: "Apache-2.0"

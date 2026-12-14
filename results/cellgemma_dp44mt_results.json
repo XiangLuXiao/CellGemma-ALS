@@ -1,0 +1,629 @@
+{
+  "model_id": "google/cellgemma-e4b",
+  "precision": "bfloat16",
+  "seed": 42,
+  "n_repeats": 4,
+  "temperature": 0.7,
+  "max_new_tokens": 8192,
+  "genome_size": 19720,
+  "total_runtime_sec": 3098.95,
+  "peak_vram_gb": 17.32,
+  "conditions": {
+    "Dp44mT_2.0uM_neuro": {
+      "id": "Dp44mT_2.0uM_neuro",
+      "label": "Dp44mT (2.0 uM)",
+      "group": "drug_neuro",
+      "context": "tahoe_cell58 (95_149_094-lib_1874)",
+      "elapsed_sec": 446.93,
+      "mean_up_deg_count": 872.2,
+      "mean_dn_deg_count": 532.5,
+      "top25_consensus_up": [
+        "SPTBN1(+1.00)",
+        "PTPRJ(+1.00)",
+        "ADAM17(+0.99)",
+        "YEATS2(+0.99)",
+        "ENO1(+0.99)",
+        "LRP1(+0.98)",
+        "LTBP4(+0.98)",
+        "GPI(+0.98)",
+        "NEK6(+0.97)",
+        "RB1CC1(+0.97)",
+        "P4HA1(+0.97)",
+        "HELZ(+0.97)",
+        "ANKRD11(+0.97)",
+        "PFKFB3(+0.96)",
+        "FAM13A(+0.96)",
+        "MXI1(+0.96)",
+        "MT2A(+0.95)",
+        "RAB40C(+0.95)",
+        "FUT11(+0.94)",
+        "ADM(+0.94)",
+        "ADAR(+0.94)",
+        "CIB1(+0.94)",
+        "HNRNPA3(+0.93)",
+        "RPL18(+0.93)",
+        "VEGFA(+0.92)"
+      ],
+      "gene_set_scores": {
+        "TFEB_CLEAR_LYSOSOME": {
+          "set_size": 18,
+          "repro_up_hits": 3,
+          "any_up_hits": 4,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.0566,
+          "fisher_odds_ratio": 3.3,
+          "fisher_p": 0.08019450129706743,
+          "up_hit_genes": [
+            "SQSTM1(+3/4,rk~372)",
+            "PSAP(+2/4,rk~603)",
+            "CTSD(+2/4,rk~757)",
+            "GLA(+1/4,rk~1470)"
+          ]
+        },
+        "ALS_LYSO_AUTOPHAGY_AXIS": {
+          "set_size": 10,
+          "repro_up_hits": 2,
+          "any_up_hits": 4,
+          "any_dn_hits": 1,
+          "mean_signed_rank_score": 0.0804,
+          "fisher_odds_ratio": 4.13,
+          "fisher_p": 0.1084422879327649,
+          "up_hit_genes": [
+            "OPTN(+3/4,rk~277)",
+            "SQSTM1(+3/4,rk~372)",
+            "TBK1(+1/4,rk~1171)",
+            "GRN(+1/4,rk~1516)"
+          ]
+        }
+      }
+    },
+    "Dp44mT_2.0uM_cell0": {
+      "id": "Dp44mT_2.0uM_cell0",
+      "label": "Dp44mT (2.0 uM) [Cell #0]",
+      "group": "drug_cell0",
+      "context": "tahoe_cell0 (95_006_105-lib_1873)",
+      "elapsed_sec": 461.52,
+      "mean_up_deg_count": 1095.2,
+      "mean_dn_deg_count": 852.5,
+      "top25_consensus_up": [
+        "ENO1(+1.00)",
+        "PABPC1(+0.99)",
+        "RPS17(+0.99)",
+        "HSPD1(+0.99)",
+        "RPL18(+0.99)",
+        "NPM1(+0.99)",
+        "ACTG1(+0.98)",
+        "HSP90AB1(+0.98)",
+        "RPL7(+0.98)",
+        "KTN1(+0.98)",
+        "RPS6(+0.98)",
+        "FTL(+0.98)",
+        "RPL23(+0.98)",
+        "RACK1(+0.98)",
+        "PGK1(+0.98)",
+        "RPL31(+0.97)",
+        "SET(+0.97)",
+        "PFN1(+0.97)",
+        "RPL26(+0.97)",
+        "NCL(+0.96)",
+        "MSN(+0.96)",
+        "KPNB1(+0.95)",
+        "NAP1L1(+0.95)",
+        "PCBP2(+0.95)",
+        "RPL11(+0.95)"
+      ],
+      "gene_set_scores": {
+        "TFEB_CLEAR_LYSOSOME": {
+          "set_size": 18,
+          "repro_up_hits": 3,
+          "any_up_hits": 3,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.0824,
+          "fisher_odds_ratio": 2.85,
+          "fisher_p": 0.11039944858129264,
+          "up_hit_genes": [
+            "PSAP(+4/4,rk~308)",
+            "SQSTM1(+3/4,rk~382)",
+            "CTSD(+3/4,rk~689)"
+          ]
+        },
+        "ALS_LYSO_AUTOPHAGY_AXIS": {
+          "set_size": 10,
+          "repro_up_hits": 2,
+          "any_up_hits": 4,
+          "any_dn_hits": 1,
+          "mean_signed_rank_score": 0.0629,
+          "fisher_odds_ratio": 3.56,
+          "fisher_p": 0.13662391866482548,
+          "up_hit_genes": [
+            "SQSTM1(+3/4,rk~382)",
+            "OPTN(+2/4,rk~646)",
+            "FUS(+1/4,rk~1120)",
+            "TBK1(+1/4,rk~1481)"
+          ]
+        }
+      }
+    },
+    "Torin1_0.5uM_neuro": {
+      "id": "Torin1_0.5uM_neuro",
+      "label": "Torin-1 (0.5 uM, mTORi ref)",
+      "group": "drug_neuro",
+      "context": "tahoe_cell58 (95_149_094-lib_1874)",
+      "elapsed_sec": 100.63,
+      "mean_up_deg_count": 426.2,
+      "mean_dn_deg_count": 275.8,
+      "top25_consensus_up": [
+        "VIM(+1.00)",
+        "MT2A(+1.00)",
+        "EIF1(+1.00)",
+        "RPS19(+0.99)",
+        "PTMA(+0.98)",
+        "RPL7(+0.98)",
+        "RPL26(+0.97)",
+        "KTN1(+0.97)",
+        "NPM1(+0.97)",
+        "RPS29(+0.97)",
+        "EEF1B2(+0.96)",
+        "RPLP0(+0.96)",
+        "NAP1L1(+0.96)",
+        "HSP90AB1(+0.96)",
+        "TPT1(+0.95)",
+        "TKT(+0.95)",
+        "RPS6(+0.95)",
+        "RPL31(+0.95)",
+        "RPL12(+0.94)",
+        "RPL18(+0.94)",
+        "RPS27(+0.94)",
+        "ENO1(+0.94)",
+        "RPS8(+0.94)",
+        "RPS24(+0.94)",
+        "RACK1(+0.94)"
+      ],
+      "gene_set_scores": {
+        "TFEB_CLEAR_LYSOSOME": {
+          "set_size": 18,
+          "repro_up_hits": 3,
+          "any_up_hits": 3,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.0489,
+          "fisher_odds_ratio": 8.26,
+          "fisher_p": 0.008360583771768102,
+          "up_hit_genes": [
+            "CTSL(+4/4,rk~194)",
+            "PSAP(+4/4,rk~378)",
+            "LAMP2(+3/4,rk~314)"
+          ]
+        },
+        "ALS_LYSO_AUTOPHAGY_AXIS": {
+          "set_size": 10,
+          "repro_up_hits": 0,
+          "any_up_hits": 0,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.0,
+          "fisher_odds_ratio": 0.0,
+          "fisher_p": 1.0,
+          "up_hit_genes": []
+        }
+      }
+    },
+    "CRISPRa_TFEB_neuro": {
+      "id": "CRISPRa_TFEB_neuro",
+      "label": "Gene activation: TFEB",
+      "group": "genetic_neuro",
+      "context": "tahoe_cell58 (95_149_094-lib_1874)",
+      "elapsed_sec": 456.22,
+      "mean_up_deg_count": 832.2,
+      "mean_dn_deg_count": 468.0,
+      "top25_consensus_up": [
+        "SPTBN1(+1.00)",
+        "GPI(+1.00)",
+        "SHB(+0.99)",
+        "RB1CC1(+0.99)",
+        "LTBP4(+0.98)",
+        "PFKFB3(+0.98)",
+        "PTPRJ(+0.98)",
+        "RND3(+0.98)",
+        "VEGFA(+0.97)",
+        "SUPT5H(+0.97)",
+        "HELZ(+0.97)",
+        "LRP1(+0.97)",
+        "YEATS2(+0.97)",
+        "ADM(+0.96)",
+        "UBE2O(+0.96)",
+        "AHNAK2(+0.96)",
+        "OGA(+0.96)",
+        "OPTN(+0.95)",
+        "PPP2R2C(+0.95)",
+        "P4HA1(+0.95)",
+        "NGLY1(+0.94)",
+        "MINK1(+0.94)",
+        "PMM2(+0.93)",
+        "AHDC1(+0.93)",
+        "APP(+0.93)"
+      ],
+      "gene_set_scores": {
+        "TFEB_CLEAR_LYSOSOME": {
+          "set_size": 18,
+          "repro_up_hits": 1,
+          "any_up_hits": 4,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.0302,
+          "fisher_odds_ratio": 1.33,
+          "fisher_p": 0.5416278732718258,
+          "up_hit_genes": [
+            "PSAP(+3/4,rk~417)",
+            "CTSD(+1/4,rk~846)",
+            "ATP6V1H(+1/4,rk~873)",
+            "SQSTM1(+1/4,rk~1286)"
+          ]
+        },
+        "ALS_LYSO_AUTOPHAGY_AXIS": {
+          "set_size": 10,
+          "repro_up_hits": 3,
+          "any_up_hits": 4,
+          "any_dn_hits": 1,
+          "mean_signed_rank_score": 0.1451,
+          "fisher_odds_ratio": 9.71,
+          "fisher_p": 0.007283602730625243,
+          "up_hit_genes": [
+            "OPTN(+4/4,rk~22)",
+            "TARDBP(+2/4,rk~450)",
+            "FUS(+2/4,rk~715)",
+            "SQSTM1(+1/4,rk~1286)"
+          ]
+        }
+      }
+    },
+    "CRISPRi_FLCN_neuro": {
+      "id": "CRISPRi_FLCN_neuro",
+      "label": "Gene knockdown: FLCN",
+      "group": "genetic_neuro",
+      "context": "tahoe_cell58 (95_149_094-lib_1874)",
+      "elapsed_sec": 206.61,
+      "mean_up_deg_count": 734.8,
+      "mean_dn_deg_count": 257.0,
+      "top25_consensus_up": [
+        "SPTBN1(+1.00)",
+        "MDM2(+1.00)",
+        "RND3(+0.99)",
+        "RB1CC1(+0.99)",
+        "NAV2(+0.99)",
+        "OGA(+0.98)",
+        "PFKFB3(+0.97)",
+        "APP(+0.97)",
+        "VPS13C(+0.97)",
+        "ADM(+0.96)",
+        "ADAM17(+0.96)",
+        "HK2(+0.96)",
+        "RASA2(+0.95)",
+        "ZBTB43(+0.95)",
+        "RAB8B(+0.94)",
+        "SUPT5H(+0.94)",
+        "PLEKHA7(+0.94)",
+        "MINK1(+0.94)",
+        "ABL2(+0.93)",
+        "P4HA1(+0.93)",
+        "SQSTM1(+0.93)",
+        "YEATS2(+0.93)",
+        "TKT(+0.93)",
+        "SWAP70(+0.92)",
+        "S100A6(+0.91)"
+      ],
+      "gene_set_scores": {
+        "TFEB_CLEAR_LYSOSOME": {
+          "set_size": 18,
+          "repro_up_hits": 3,
+          "any_up_hits": 5,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.1119,
+          "fisher_odds_ratio": 7.38,
+          "fisher_p": 0.011249289510979355,
+          "up_hit_genes": [
+            "SQSTM1(+4/4,rk~37)",
+            "PSAP(+4/4,rk~162)",
+            "ATP6V1H(+2/4,rk~555)",
+            "LAMP2(+1/4,rk~78)",
+            "GLA(+1/4,rk~1050)"
+          ]
+        },
+        "ALS_LYSO_AUTOPHAGY_AXIS": {
+          "set_size": 10,
+          "repro_up_hits": 2,
+          "any_up_hits": 2,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.1388,
+          "fisher_odds_ratio": 9.21,
+          "fisher_p": 0.027436617820805188,
+          "up_hit_genes": [
+            "SQSTM1(+4/4,rk~37)",
+            "OPTN(+2/4,rk~41)"
+          ]
+        }
+      }
+    },
+    "CRISPRi_NR3C1_neuro": {
+      "id": "CRISPRi_NR3C1_neuro",
+      "label": "Gene knockdown: NR3C1",
+      "group": "genetic_neuro",
+      "context": "tahoe_cell58 (95_149_094-lib_1874)",
+      "elapsed_sec": 457.66,
+      "mean_up_deg_count": 1010.0,
+      "mean_dn_deg_count": 440.0,
+      "top25_consensus_up": [
+        "SPTBN1(+1.00)",
+        "PFKFB3(+1.00)",
+        "P4HA1(+0.99)",
+        "PTPRJ(+0.99)",
+        "MINK1(+0.98)",
+        "UBR5(+0.98)",
+        "SHB(+0.98)",
+        "SUPT5H(+0.98)",
+        "RND3(+0.97)",
+        "PPP1R15A(+0.97)",
+        "OGA(+0.97)",
+        "SPSB1(+0.97)",
+        "MAFK(+0.96)",
+        "HNRNPC(+0.95)",
+        "UBC(+0.95)",
+        "RB1CC1(+0.95)",
+        "KDM5C(+0.94)",
+        "AHDC1(+0.94)",
+        "YEATS2(+0.94)",
+        "NONO(+0.94)",
+        "SART1(+0.93)",
+        "ETS2(+0.92)",
+        "ATF3(+0.92)",
+        "PDK3(+0.91)",
+        "PTTG1IP(+0.91)"
+      ],
+      "gene_set_scores": {
+        "TFEB_CLEAR_LYSOSOME": {
+          "set_size": 18,
+          "repro_up_hits": 4,
+          "any_up_hits": 8,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.1024,
+          "fisher_odds_ratio": 4.79,
+          "fisher_p": 0.01635474111481391,
+          "up_hit_genes": [
+            "LAMP2(+3/4,rk~163)",
+            "PSAP(+3/4,rk~365)",
+            "HEXA(+2/4,rk~448)",
+            "GABARAP(+2/4,rk~999)",
+            "GLA(+1/4,rk~1313)",
+            "SQSTM1(+1/4,rk~1563)",
+            "GPNMB(+1/4,rk~1726)",
+            "ATP6V1A(+1/4,rk~1823)"
+          ]
+        },
+        "ALS_LYSO_AUTOPHAGY_AXIS": {
+          "set_size": 10,
+          "repro_up_hits": 3,
+          "any_up_hits": 5,
+          "any_dn_hits": 1,
+          "mean_signed_rank_score": 0.0903,
+          "fisher_odds_ratio": 7.18,
+          "fisher_p": 0.015954292633187976,
+          "up_hit_genes": [
+            "OPTN(+2/4,rk~12)",
+            "TARDBP(+2/4,rk~547)",
+            "GRN(+2/4,rk~1195)",
+            "SQSTM1(+1/4,rk~1563)",
+            "GPNMB(+1/4,rk~1726)"
+          ]
+        }
+      }
+    },
+    "CRISPRa_PPARG_neuro": {
+      "id": "CRISPRa_PPARG_neuro",
+      "label": "Gene activation: PPARG",
+      "group": "genetic_neuro",
+      "context": "tahoe_cell58 (95_149_094-lib_1874)",
+      "elapsed_sec": 453.26,
+      "mean_up_deg_count": 557.8,
+      "mean_dn_deg_count": 424.8,
+      "top25_consensus_up": [
+        "SPTBN1(+1.00)",
+        "SHB(+0.99)",
+        "GPI(+0.99)",
+        "DGKD(+0.98)",
+        "PFKFB3(+0.98)",
+        "SUPT5H(+0.98)",
+        "MAFK(+0.97)",
+        "RPS19(+0.96)",
+        "MT2A(+0.96)",
+        "ANGPTL4(+0.96)",
+        "SLC6A6(+0.96)",
+        "APP(+0.96)",
+        "MINK1(+0.95)",
+        "MSN(+0.95)",
+        "SET(+0.94)",
+        "RPL26(+0.94)",
+        "RPL18(+0.94)",
+        "RPS27(+0.92)",
+        "RNF20(+0.92)",
+        "CIB1(+0.91)",
+        "EHBP1L1(+0.91)",
+        "PCBP2(+0.89)",
+        "DHX40(+0.89)",
+        "NONO(+0.88)",
+        "PTMA(+0.87)"
+      ],
+      "gene_set_scores": {
+        "TFEB_CLEAR_LYSOSOME": {
+          "set_size": 18,
+          "repro_up_hits": 0,
+          "any_up_hits": 7,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.0388,
+          "fisher_odds_ratio": 0.0,
+          "fisher_p": 1.0,
+          "up_hit_genes": [
+            "PSAP(+1/4,rk~425)",
+            "LAMP2(+1/4,rk~476)",
+            "CTSB(+1/4,rk~491)",
+            "CTSL(+1/4,rk~724)",
+            "SQSTM1(+1/4,rk~1138)",
+            "CTSD(+1/4,rk~1147)",
+            "GABARAP(+1/4,rk~1251)"
+          ]
+        },
+        "ALS_LYSO_AUTOPHAGY_AXIS": {
+          "set_size": 10,
+          "repro_up_hits": 0,
+          "any_up_hits": 3,
+          "any_dn_hits": 4,
+          "mean_signed_rank_score": -0.0693,
+          "fisher_odds_ratio": 0.0,
+          "fisher_p": 1.0,
+          "up_hit_genes": [
+            "TARDBP(+1/4,rk~666)",
+            "SQSTM1(+1/4,rk~1138)",
+            "FUS(+1/4,rk~1321)"
+          ]
+        }
+      }
+    },
+    "CRISPRi_MTOR_neuro": {
+      "id": "CRISPRi_MTOR_neuro",
+      "label": "Gene knockdown: MTOR",
+      "group": "genetic_neuro",
+      "context": "tahoe_cell58 (95_149_094-lib_1874)",
+      "elapsed_sec": 61.45,
+      "mean_up_deg_count": 224.0,
+      "mean_dn_deg_count": 181.2,
+      "top25_consensus_up": [
+        "SPTBN1(+1.00)",
+        "NRIP1(+0.99)",
+        "VIM(+0.99)",
+        "PLOD2(+0.99)",
+        "RND3(+0.96)",
+        "ANGPTL4(+0.95)",
+        "PALM2AKAP2(+0.94)",
+        "EIF1(+0.93)",
+        "UBC(+0.93)",
+        "PCBP2(+0.91)",
+        "SHB(+0.91)",
+        "ST3GAL1(+0.90)",
+        "PDZD8(+0.90)",
+        "MSI2(+0.90)",
+        "EIF4G2(+0.88)",
+        "SERINC1(+0.88)",
+        "KLF7(+0.87)",
+        "MT2A(+0.87)",
+        "NPM1(+0.86)",
+        "PABPC1(+0.85)",
+        "SET(+0.83)",
+        "RPL7(+0.82)",
+        "EEF2(+0.82)",
+        "TNKS1BP1(+0.81)",
+        "RPS2(+0.81)"
+      ],
+      "gene_set_scores": {
+        "TFEB_CLEAR_LYSOSOME": {
+          "set_size": 18,
+          "repro_up_hits": 2,
+          "any_up_hits": 2,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.0104,
+          "fisher_odds_ratio": 10.92,
+          "fisher_p": 0.017583476719740188,
+          "up_hit_genes": [
+            "PSAP(+4/4,rk~190)",
+            "CTSL(+2/4,rk~223)"
+          ]
+        },
+        "ALS_LYSO_AUTOPHAGY_AXIS": {
+          "set_size": 10,
+          "repro_up_hits": 1,
+          "any_up_hits": 1,
+          "any_dn_hits": 1,
+          "mean_signed_rank_score": -0.0061,
+          "fisher_odds_ratio": 9.67,
+          "fisher_p": 0.10843738877674347,
+          "up_hit_genes": [
+            "TARDBP(+3/4,rk~169)"
+          ]
+        }
+      }
+    },
+    "CRISPRi_KEAP1_neuro": {
+      "id": "CRISPRi_KEAP1_neuro",
+      "label": "Gene knockdown: KEAP1",
+      "group": "genetic_neuro",
+      "context": "tahoe_cell58 (95_149_094-lib_1874)",
+      "elapsed_sec": 454.67,
+      "mean_up_deg_count": 1383.5,
+      "mean_dn_deg_count": 1280.8,
+      "top25_consensus_up": [
+        "SLC6A6(+0.99)",
+        "RPL7(+0.99)",
+        "SET(+0.99)",
+        "RPL26(+0.99)",
+        "GPI(+0.98)",
+        "NAP1L1(+0.98)",
+        "RPL18(+0.97)",
+        "NPM1(+0.97)",
+        "RACK1(+0.97)",
+        "RPS6(+0.97)",
+        "HSPD1(+0.97)",
+        "PABPC1(+0.97)",
+        "RAN(+0.97)",
+        "HSP90AB1(+0.97)",
+        "RPL12(+0.97)",
+        "FTL(+0.96)",
+        "EIF4B(+0.96)",
+        "RPS8(+0.96)",
+        "RPL31(+0.96)",
+        "RPS27A(+0.96)",
+        "RPS2(+0.96)",
+        "RPS17(+0.96)",
+        "RPL19(+0.96)",
+        "RPLP0(+0.95)",
+        "RPL23(+0.95)"
+      ],
+      "gene_set_scores": {
+        "TFEB_CLEAR_LYSOSOME": {
+          "set_size": 18,
+          "repro_up_hits": 6,
+          "any_up_hits": 6,
+          "any_dn_hits": 0,
+          "mean_signed_rank_score": 0.1758,
+          "fisher_odds_ratio": 6.22,
+          "fisher_p": 0.0014577039574763524,
+          "up_hit_genes": [
+            "PSAP(+4/4,rk~167)",
+            "SQSTM1(+4/4,rk~231)",
+            "GLA(+4/4,rk~535)",
+            "LAMP2(+4/4,rk~1055)",
+            "ATP6V1A(+3/4,rk~1099)",
+            "CTSL(+2/4,rk~189)"
+          ]
+        },
+        "ALS_LYSO_AUTOPHAGY_AXIS": {
+          "set_size": 10,
+          "repro_up_hits": 3,
+          "any_up_hits": 3,
+          "any_dn_hits": 3,
+          "mean_signed_rank_score": 0.1018,
+          "fisher_odds_ratio": 5.32,
+          "fisher_p": 0.033533562963295856,
+          "up_hit_genes": [
+            "SQSTM1(+4/4,rk~231)",
+            "FUS(+4/4,rk~557)",
+            "TARDBP(+4/4,rk~672)"
+          ]
+        }
+      }
+    }
+  },
+  "cross_cell_robustness": {
+    "Dp44mT_2.0uM_cell58_vs_cell0": {
+      "signed_cosine": 0.8894,
+      "co_active_genes": 1393,
+      "direction_match": 0.9986,
+      "top200_up_overlap_count": 129,
+      "top200_up_jaccard": 0.476
+    }
+  }
+}
